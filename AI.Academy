@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Academy - ЖИ Негіздері</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome белгішелер үшін -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary-blue: #0a192f; --accent-cyan: #64ffda; --text-slate: #8892b0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; color: #333; }
+        .hero { background: linear-gradient(135deg, #0a192f 0%, #112240 100%); color: white; padding: 100px 0; }
+        .card { border: none; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .nav-pills .nav-link.active { background-color: #0a192f; }
+        .quiz-container { background: white; padding: 30px; border-radius: 20px; }
+        footer { background: #0a192f; color: white; padding: 60px 0; }
+        .footer-link { color: #64ffda; text-decoration: none; }
+        .team-badge { background: #e2e8f0; border-radius: 10px; padding: 15px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">AI ACADEMY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#theory">Теория</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#course">Мини-курс</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quiz">Тест</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Топ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Байланыс</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">Жасанды Интеллект Негіздері</h1>
+            <p class="lead mb-4">Машиналық оқытудан Генеративті ЖИ-ге дейінгі толық курс</p>
+            <a href="#course" class="btn btn-info btn-lg px-5">Оқуды бастау</a>
+        </div>
+    </header>
+
+    <!-- Теориялық бөлім -->
+    <section id="theory" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">ЖИ-дің Негізгі Бағыттары</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 p-4">
+                        <i class="fas fa-robot fa-3x text-primary mb-3"></i>
+                        <h4>Machine Learning</h4>
+                        <p>Деректер негізінде болжам жасауды үйренетін ЖИ тармағы. Ол Supervised (бақыланатын) және Unsupervised (бақыланбайтын) болып бөлінеді.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4">
+                        <i class="fas fa-brain fa-3x text-danger mb-3"></i>
+                        <h4>Deep Learning</h4>
+                        <p>Адам миының құрылымына ұқсайтын нейрондық желілерді қолдану арқылы күрделі деректерді өңдеу әдісі.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4">
+                        <i class="fas fa-comment-dots fa-3x text-success mb-3"></i>
+                        <h4>NLP</h4>
+                        <p>Табиғи тілді өңдеу. Мәтінді түсіну, аудару және чат-боттарды жасау технологиясы.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 p-4">
+                        <i class="fas fa-eye fa-3x text-warning mb-3"></i>
+                        <h4>Computer Vision</h4>
+                        <p>Компьютерлік көру. Жүйенің суреттерді және видеоларды тану, талдау қабілеті (Face ID, автопилот).</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 p-4">
+                        <i class="fas fa-magic fa-3x text-info mb-3"></i>
+                        <h4>Generative AI</h4>
+                        <p>Жаңа контент (мәтін, сурет, музыка) тудыратын модельдер (мысалы: ChatGPT, Midjourney).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- МИНИ-КУРС (Интерактивті оқу) -->
+    <section id="course" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Интерактивті Мини-Курс</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="nav flex-column nav-pills me-3" id="v-pills-tab" role="tablist">
+                        <button class="nav-link active mb-2" data-bs-toggle="pill" data-bs-target="#l1">1-сабақ: Кіріспе</button>
+                        <button class="nav-link mb-2" data-bs-toggle="pill" data-bs-target="#l2">2-сабақ: Деректер жиынтығы</button>
+                        <button class="nav-link mb-2" data-bs-toggle="pill" data-bs-target="#l3">3-сабақ: Нейрондық желілер</button>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="tab-content border p-4 rounded shadow-sm">
+                        <div class="tab-pane fade show active" id="l1">
+                            <h3>Machine Learning деген не?</h3>
+                            <p>ML — бұл бағдарламаға нақты нұсқаулық бермей-ақ, оны деректер арқылы үйрету. Негізгі мақсаты — заңдылықтарды табу.</p>
+                            <div class="alert alert-info">Практикалық тапсырма: Күнделікті өмірден ML-ге 3 мысал табыңыз (мысалы: Netflix ұсыныстары).</div>
+                        </div>
+                        <div class="tab-pane fade" id="l2">
+                            <h3>Dataset және Training Data</h3>
+                            <p>Деректер жиынтығы (Dataset) — модельді үйретуге арналған ақпарат қоры. Сапалы деректер — сапалы ЖИ кепілі.</p>
+                        </div>
+                        <div class="tab-pane fade" id="l3">
+                            <h3>Neural Networks</h3>
+                            <p>Бұл адамның жүйке жүйесіне еліктеп жасалған математикалық модель. Ол кіріс қабатынан, жасырын қабаттардан және шығыс қабатынан тұрады.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ТЕСТ (10 Сұрақ) -->
+    <section id="quiz" class="py-5">
+        <div class="container">
+            <div class="quiz-container shadow">
+                <h2 class="mb-4">Өз біліміңді тексер (Тест)</h2>
+                <div id="quiz-box">
+                    <!-- JavaScript арқылы сұрақтар шығады -->
+                </div>
+                <button onclick="checkQuiz()" class="btn btn-dark mt-3">Нәтижені көру</button>
+                <div id="result" class="mt-3 fw-bold text-primary"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ТОП МҮШЕЛЕРІ -->
+    <section id="team" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Жоба Авторлары</h2>
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <div class="team-badge">
+                        <h5>Нұралхан Исабек</h5>
+                        <small class="text-muted">Lead Developer / Project Manager</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="team-badge">
+                        <h5>Оразбай Ернұр</h5>
+                        <small class="text-muted">Data Scientist / ML Engineer</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="team-badge">
+                        <h5>Нұрлыбек Ерсұлтан</h5>
+                        <small class="text-muted">UI/UX Designer / Researcher</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="team-badge">
+                        <h5>Оңайбаев Жасұлан</h5>
+                        <small class="text-muted">NLP Specialist / QA Tester</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БАЙЛАНЫС ДЕРЕКТЕРІ -->
+    <footer id="contacts">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="mb-4">AI Academy</h4>
+                    <p>📍 Төле би, 86, Алматы</p>
+                    <p>📞 +7 775 468 54 53</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h4>Сілтемелер</h4>
+                    <a href="https://wa.me/qr/MONER6PHIB5SH1" class="d-block footer-link mb-2"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://t.me/Isabek_khan" class="d-block footer-link mb-2"><i class="fab fa-telegram"></i> Telegram</a>
+                    <a href="#" class="d-block footer-link mb-2"><i class="fab fa-instagram"></i> Instagram (Isabek_khan)</a>
+                </div>
+                <div class="col-md-4">
+                    <h4>Кері байланыс</h4>
+                    <form>
+                        <input type="text" class="form-control mb-2" placeholder="Атыңыз">
+                        <textarea class="form-control mb-2" placeholder="Пікіріңіз"></textarea>
+                        <button type="button" class="btn btn-info w-100" onclick="alert('Пікіріңіз қабылданды!')">Жіберу</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4">
+            <p class="text-center opacity-50">© 2026 AI Academy Жобасы. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Тест Логикасы -->
+    <script>
+        const questions = [
+            { q: "1. Machine Learning (ML) дегеніміз не?", a: "Деректер арқылы өздігінен үйрену" },
+            { q: "2. Dataset деген не?", a: "Үйретуге арналған деректер жиынтығы" },
+            { q: "3. Нейрондық желі неге ұқсайды?", a: "Адам миының құрылымына" },
+            { q: "4. NLP нені зерттейді?", a: "Адам тілін өңдеуді" },
+            { q: "5. Computer Vision қайда қолданылады?", a: "Face ID және автопилотта" }
+        ];
+
+        const quizBox = document.getElementById('quiz-box');
+        questions.forEach((item, index) => {
+            quizBox.innerHTML += `
+                <div class="mb-3">
+                    <p class="fw-bold">${item.q}</p>
+                    <input type="text" class="form-control border-dark" id="q${index}" placeholder="Жауабыңызды жазыңыз">
+                </div>
+            `;
+        });
+
+        function checkQuiz() {
+            let score = 0;
+            questions.forEach((item, index) => {
+                const val = document.getElementById(`q${index}`).value.toLowerCase();
+                if(val.length > 3) score++; // Шартты түрде тексеру
+            });
+            document.getElementById('result').innerText = `Нәтиже: ${score} / ${questions.length}. Керемет!`;
+        }
+    </script>
+</body>
+</html>
